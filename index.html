@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoEF — Tecnologías Aplicadas a la Educación Física</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<!-- ==========================================
+     CABECERA
+=========================================== -->
+<header>
+
+    <!-- Fila superior: toggle modo oscuro -->
+    <div class="header-top">
+        <button id="btnDark" class="btn-dark" title="Modo oscuro">🌙</button>
+    </div>
+
+    <div class="header-badge">Proyecto Académico · MVP · 2025</div>
+    <h1>Tecno<span class="accent">EF</span></h1>
+    <p class="subtitle">Panel interactivo de tecnologías aplicadas a la Educación Física</p>
+
+
+</header>
+
+
+<!-- ==========================================
+     CONTENIDO PRINCIPAL
+=========================================== -->
+<main>
+    <p class="grid-label">Selecciona un tema para explorar</p>
+
+    <!-- Las tarjetas se generan dinámicamente desde app.js -->
+    <div class="grid" id="grid" role="list"></div>
+</main>
+
+
+<!-- ==========================================
+     PIE DE PÁGINA
+=========================================== -->
+<footer>
+    TecnoEF &mdash; Material académico universitario &middot; Educación Física &amp; Tecnología
+</footer>
+
+
+<!-- ==========================================
+     MODAL / OVERLAY
+     El contenido se inyecta dinámicamente desde app.js
+=========================================== -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+    <div class="modal" id="modal"></div>
+</div>
+
+
+<!-- ==========================================
+     JAVASCRIPT — cargado al final para que el
+     DOM ya exista cuando el script se ejecuta.
+=========================================== -->
+<script src="app.js"></script>
+
+</body>
+</html>
